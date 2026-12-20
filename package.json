@@ -1,0 +1,28 @@
+{
+  "name": "new_web",
+  "version": "1.0.0",
+  "description": "Just making a website to learn how front end and backend work",
+  "homepage": "https://github.com/Shrey785/NEW_WEB#readme",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Shrey785/NEW_WEB/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Shrey785/NEW_WEB.git"
+  },
+  "license": "ISC",
+  "author": "Shrey Rao",
+  "main": "index.js",
+  "scripts": {
+    "start": "node backend/src/index.js",
+    "dev": "nodemon backend/src/index.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.6",
+    "nodemon": "^3.1.14"
+  }
+}
